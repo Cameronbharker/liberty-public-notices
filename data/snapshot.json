@@ -4,44 +4,6 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
-      "id": "20261027023",
-      "pin": "8572700028",
-      "title": "Pre-Solicitation - Bid# 2700028 - Truck, BEV Utility - DSNY",
-      "agency": "Citywide Administrative Services",
-      "description": "The purpose of this meeting is to review the solicitation documents for this commodity and ensure a successful bid by clarifying the best products and maximizing competition. Your participation will assist us in revising bid terms and/or specifications (if needed) prior to bid opening to meet this goal. The exchange of information among buyers and sellers is necessary so vendors can understand City requirements and the City can obtain industry advice on current standards, new technology, commercial equivalents, and new products and product lines. To attend Pre-Solicitation Conference, join via MS TEAMS Phone Conference ID 116 061 926 8, Call-In #: +1 646-893-7101 or email vsukhram@dcas.nyc.gov/ mhatchikian@dcas.nyc.gov to request the web link and invite for the video conference.",
-      "published": "2026-11-04",
-      "deadline": "2026-11-30T14:00:00.000Z",
-      "deadlineLocal": "2026-11-30T09:00:00",
-      "method": "Other",
-      "category": "Goods",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261027023"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
-      "id": "20261006031",
-      "pin": "MHP-1125",
-      "title": "Bid Extension: RFP for Provider Data Management services",
-      "agency": "NYC Health + Hospitals",
-      "description": "MetroPlusHealth is seeking a qualified vendor to provide a comprehensive Provider Data Management and Maintenance solution that supports the end-to-end lifecycle management of provider data across multiple lines of business and operational functions, including provider network management, credentialing, contracting, claims administration, provider directories, regulatory reporting, and compliance activities.",
-      "published": "2026-10-13",
-      "deadline": "2026-11-30T20:00:00.000Z",
-      "deadlineLocal": "2026-11-30T15:00:00",
-      "method": "Request for Proposals",
-      "category": "Services (other than human services)",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261006031"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
       "id": "20261006017",
       "pin": "85727B0029",
       "title": "Bid Extension: 85727B0029-2700014 - Stump Grinder - PARKS",
@@ -1643,6 +1605,25 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
+      "id": "20261120020",
+      "pin": "202716REENTRY",
+      "title": "New York County Re-entry Task Force",
+      "agency": "District Attorney - New York County",
+      "description": "The District Attorney s Office of New York County (DANY) and New York State Department of Corrections and Community Supervision (DOCCS) are requesting proposals from qualified organizations to administer the New York County Re-entry Task Force (NYCRTF). The goal of the NYCRTF is to reduce recidivism and support people in successfully transitioning from prison to the community. The contract term will be within the period October 1, 2027 to September 30, 2028. The contract term will run for one (1) year; and DANY will, at its discretion, renew the contract for two (2) one-year renewals subject to funding availability. All questions and requests for additional information concerning this Negotiated Acquisition must be directed, via email, to BIDSRFPS@dany.nyc.gov, with a copy to kairyse@dany.nyc.gov. The deadline for submitting questions is December 10, 2026 at 5:00pm. Answers to all questions will be available as an addendum. It will be the responsibility of proposers to check the City Record website to remain up-to-date regarding all addenda issued. Applicants may submit a proposal via email to bidsrfps@dany.nyc.gov with a copy to kairyse@dany.nyc.gov no later than January 11, 2027 at 3:00 P.M.",
+      "published": "2026-11-30",
+      "deadline": "2027-01-11T20:00:00.000Z",
+      "deadlineLocal": "2027-01-11T15:00:00",
+      "method": "Negotiated Acquisition",
+      "category": "Human Services/Client Services",
+      "trades": [
+        "Other"
+      ],
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261120020"
+    },
+    {
+      "region": "NYC",
+      "source": "NYC City Record",
+      "dateLabel": "Bid deadline",
       "id": "20261023009",
       "pin": "2863",
       "title": "Correction: NYC Care Enrollment & Outreach",
@@ -1945,8 +1926,8 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260729023"
     }
   ],
-  "rows": 2576,
-  "fetchedAt": "2026-11-30T11:44:11.667Z",
-  "sourceDate": "2026-11-27",
+  "rows": 2568,
+  "fetchedAt": "2026-12-01T02:21:12.264Z",
+  "sourceDate": "2026-11-30",
   "stale": false
 }
