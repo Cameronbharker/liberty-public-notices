@@ -4,44 +4,6 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
-      "id": "20261028017",
-      "pin": "8572700023",
-      "title": "Bid 2700023 - Truck Rack and Safety - DOT - Pre-Solicitation Conference",
-      "agency": "Citywide Administrative Services",
-      "description": "The purpose of this meeting is to review the solicitation documents for this commodity and ensure a successful bid by clarifying the best products and maximizing competition. Your participation will assist us in revising bid terms and/or specifications (if needed) prior to bid opening to meet this goal. The exchange of information among buyers and sellers is necessary so vendors can understand City requirements and the City can obtain industry advice on current standards, new technology, commercial equivalents, and new products and product lines. To attend the pre-solicitation conference, join via MS TEAMS Phone Conference ID: 859 289 427#, Call in # 1-646-893-7101, or email clikokas@dcas.nyc.gov / mhatchikian@dcas.nyc.gov / mrudina@dcas.nyc.gov to request the web link and invite for the video conference.",
-      "published": "2026-11-12",
-      "deadline": "2026-12-07T15:30:00.000Z",
-      "deadlineLocal": "2026-12-07T10:30:00",
-      "method": "Other",
-      "category": "Goods",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261028017"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
-      "id": "20261009017",
-      "pin": "07227P0001",
-      "title": "07227P0001-Modernized Commissary Operations",
-      "agency": "Correction",
-      "description": "The New York City Department of Correction is requesting proposals for an all-purpose commissary vendor to supplement and modernize operations. The selected vendor would supply, store, fulfill, package, and deliver individualized commissary orders for Person-In Custody (hence forth referred to as PIC). There will be a Highly Recomended Pre-Proposal Conference for this solicitation on Monday, November 9, 2026 at 10:00 A.M. Please see invite below: Microsoft Teams meeting Join: https://teams.microsoft.com/meet/248131670663599?p=gJXWakX5VgJdOYQHAH Meeting ID: 248 131 670 663 599 Passcode: w4ps7YU6 Dial in by phone +1 646-893-7101,,181245563# United States, New York City Find a local number Phone conference ID: 181 245 563# Tenant key: cityofnewyork@m.webex.com Video ID: 112 085 897 3",
-      "published": "2026-10-20",
-      "deadline": "2026-12-07T20:00:00.000Z",
-      "deadlineLocal": "2026-12-07T15:00:00",
-      "method": "Competitive Sealed Proposals",
-      "category": "Services (other than human services)",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261009017"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
       "id": "20260929029",
       "pin": "82627B0004",
       "title": "Bid Extension: 82627B0004-BEDC OB-144A: Total Residual Chlorine (TRC) Optimization at the Oakwood Beach Wastewater Resource Recovery Facility (WRRF)",
@@ -134,25 +96,6 @@
       "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=26DPP01290&external=true&parentUrl=close"
     },
     {
-      "id": "nj-26DPP01199",
-      "pin": "26DPP01199",
-      "title": "T2775 - Data Entry/Verification Services - Division of Revenue and Enterprise Services",
-      "agency": "NJ Division of Purchase and Property",
-      "region": "NJ",
-      "source": "NJSTART",
-      "dateLabel": "Bid opening",
-      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
-      "published": "",
-      "deadline": "2026-12-08T19:00:00.000Z",
-      "deadlineLocal": "2026-12-08T14:00:00",
-      "method": "State bid solicitation",
-      "category": "",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=26DPP01199&external=true&parentUrl=close"
-    },
-    {
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
@@ -170,25 +113,6 @@
         "Other"
       ],
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260923029"
-    },
-    {
-      "id": "nj-26DPP01332",
-      "pin": "26DPP01332",
-      "title": "T3076- New Jersey Early Intervention Services (NJEIS)",
-      "agency": "NJ Division of Purchase and Property",
-      "region": "NJ",
-      "source": "NJSTART",
-      "dateLabel": "Bid opening",
-      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
-      "published": "",
-      "deadline": "2026-12-09T19:00:00.000Z",
-      "deadlineLocal": "2026-12-09T14:00:00",
-      "method": "State bid solicitation",
-      "category": "",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=26DPP01332&external=true&parentUrl=close"
     },
     {
       "region": "NYC",
@@ -1295,6 +1219,25 @@
       "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=26DPP01287&external=true&parentUrl=close"
     },
     {
+      "id": "nj-26DPP01199",
+      "pin": "26DPP01199",
+      "title": "T2775 - Data Entry/Verification Services - Division of Revenue and Enterprise Services",
+      "agency": "NJ Division of Purchase and Property",
+      "region": "NJ",
+      "source": "NJSTART",
+      "dateLabel": "Bid opening",
+      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
+      "published": "",
+      "deadline": "2027-01-05T19:00:00.000Z",
+      "deadlineLocal": "2027-01-05T14:00:00",
+      "method": "State bid solicitation",
+      "category": "",
+      "trades": [
+        "Other"
+      ],
+      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=26DPP01199&external=true&parentUrl=close"
+    },
+    {
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
@@ -1771,6 +1714,25 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260916015"
     },
     {
+      "id": "nj-26DPP01332",
+      "pin": "26DPP01332",
+      "title": "T3076- New Jersey Early Intervention Services (NJEIS)",
+      "agency": "NJ Division of Purchase and Property",
+      "region": "NJ",
+      "source": "NJSTART",
+      "dateLabel": "Bid opening",
+      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
+      "published": "",
+      "deadline": "2027-01-27T19:00:00.000Z",
+      "deadlineLocal": "2027-01-27T14:00:00",
+      "method": "State bid solicitation",
+      "category": "",
+      "trades": [
+        "Other"
+      ],
+      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=26DPP01332&external=true&parentUrl=close"
+    },
+    {
       "id": "nj-27DPP01384",
       "pin": "27DPP01384",
       "title": "T3052 - Crash Records Electronic Data Transfer System",
@@ -1942,8 +1904,8 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260729023"
     }
   ],
-  "rows": 2508,
-  "fetchedAt": "2026-12-07T01:54:57.619Z",
+  "rows": 2466,
+  "fetchedAt": "2026-12-08T02:10:26.096Z",
   "sourceDate": "2026-12-04",
   "stale": false
 }
