@@ -4,25 +4,6 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
-      "id": "20261027010",
-      "pin": "82627P0005",
-      "title": "Correction: Construction Management Services for the Rehabilitation of the Wallkill Blow-off Chamber",
-      "agency": "Environmental Protection",
-      "description": "This Request for Proposal ( RFx) is being released through PASSPort, New York City s online procurement portal. Responses to this RFx should be submitted via PASSPort. To access the solicitation, vendors should visit the PASSPort Public Portal at https://www.nyc.gov/site/mocs/passport/about-passport.page and click on the Search Funding Opportunities in PASSPort blue box. This will take you to the Public Portal of all procurements in the PASSPort system. To quickly locate the RFx, insert the EPIN 82627P0005 into the Keywords search field. Anyone requiring assistance from the MOCS Service Desk should use their Inquiry Submission Form:https://mocssupport.atlassian.net/servicedesk/customer/portal/8/group/29/create/157",
-      "published": "2026-11-02",
-      "deadline": "2026-12-10T21:00:00.000Z",
-      "deadlineLocal": "2026-12-10T16:00:00",
-      "method": "Competitive Sealed Proposals",
-      "category": "Construction Related Services",
-      "trades": [
-        "Construction"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261027010"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
       "id": "20261102014",
       "pin": "85727B0033",
       "title": "Correction: Bid 2700018 - Air Conditioners (Window & In-Wall)",
@@ -2125,7 +2106,7 @@
     }
   ],
   "rows": 2440,
-  "fetchedAt": "2026-12-10T19:51:43.140Z",
+  "fetchedAt": "2026-12-11T10:20:13.474Z",
   "sourceDate": "2026-12-10",
   "stale": false
 }
