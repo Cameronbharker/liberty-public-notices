@@ -405,6 +405,25 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
+      "id": "20261207018",
+      "pin": "102202700004",
+      "title": "VARIOUS PRINTING & PRINT FINISHING EQUIPMENT AND ACCESSORIES FOR THE NYC COUNCIL",
+      "agency": "City Council",
+      "description": "The New York City Council intends to procure various printing & print finishing equipment and accessories utilizing the M/WBE Small Purchase method. This procurement opportunity is limited to businesses certified as New York City minority or women-owned business enterprises pursuant to New York City Charter § 1304. Contact Pratima Persaud at ppersaud@council.nyc.gov for a copy of the RFQ.",
+      "published": "2026-12-14",
+      "deadline": "2026-12-18T18:00:00.000Z",
+      "deadlineLocal": "2026-12-18T13:00:00",
+      "method": "M/WBE Noncompetitive Small Purchase",
+      "category": "Goods and Services",
+      "trades": [
+        "Supplies"
+      ],
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207018"
+    },
+    {
+      "region": "NYC",
+      "source": "NYC City Record",
+      "dateLabel": "Bid deadline",
       "id": "20261124014",
       "pin": "M-RFI1007",
       "title": "Correction: Request for Information (RFI) for Member Experience and Journey Measurement Platform",
@@ -2048,8 +2067,8 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260729023"
     }
   ],
-  "rows": 2339,
-  "fetchedAt": "2026-12-14T01:01:47.837Z",
-  "sourceDate": "2026-12-11",
+  "rows": 2346,
+  "fetchedAt": "2026-12-14T15:45:03.789Z",
+  "sourceDate": "2026-12-14",
   "stale": false
 }
