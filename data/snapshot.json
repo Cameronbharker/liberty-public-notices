@@ -4,25 +4,6 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
-      "id": "20261116019",
-      "pin": "85027B0023",
-      "title": "HWXPRATT - RECONSTRUCTION OF PRATT AVENUE RETAINING WALL, THE BRONX",
-      "agency": "Design and Construction",
-      "description": "Responses to this CSB must be submitted via PASSPort. To access the solicitation, vendors should visit the PASSPort Public Portal at the following website: https://passport.cityofnewyork.us/page.aspx/en/rfp/request_browse_public. Click on the Search Funding Opportunities in PASSPort blue box. This will take you to the Public Portal of all procurements in the PASSPort system. To quickly locate the CSB, insert the EPIN (85027B0023) into the Keywords search field. Please note, this link is only for NON-PQL projects. For PQL projects, only certified vendors will receive the solicitations.",
-      "published": "2026-11-20",
-      "deadline": "2026-12-16T19:00:00.000Z",
-      "deadlineLocal": "2026-12-16T14:00:00",
-      "method": "Competitive Sealed Bids",
-      "category": "Construction Related Services",
-      "trades": [
-        "Construction"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261116019"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
       "id": "20261125005",
       "pin": "27-00042R",
       "title": "RFP 27-00042R - Information Technology Services in Connection with Contingent and Temporary Staffing",
@@ -284,25 +265,6 @@
         "Supplies"
       ],
       "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=27DPP01359&external=true&parentUrl=close"
-    },
-    {
-      "id": "nj-27DPP01338",
-      "pin": "27DPP01338",
-      "title": "T2789 Bucket Truck, Minimum 19,500 lb. GVWR Crew Cab and Chassis, DRW, 4WD with Maximum 10.5 Foot Se",
-      "agency": "NJ Division of Purchase and Property",
-      "region": "NJ",
-      "source": "NJSTART",
-      "dateLabel": "Bid opening",
-      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
-      "published": "",
-      "deadline": "2026-12-22T19:00:00.000Z",
-      "deadlineLocal": "2026-12-22T14:00:00",
-      "method": "State bid solicitation",
-      "category": "",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=27DPP01338&external=true&parentUrl=close"
     },
     {
       "region": "NYC",
@@ -1108,6 +1070,25 @@
         "Construction"
       ],
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261130020"
+    },
+    {
+      "id": "nj-27DPP01338",
+      "pin": "27DPP01338",
+      "title": "T2789 Bucket Truck, Minimum 19,500 lb. GVWR Crew Cab and Chassis, DRW, 4WD with Maximum 10.5 Foot Se",
+      "agency": "NJ Division of Purchase and Property",
+      "region": "NJ",
+      "source": "NJSTART",
+      "dateLabel": "Bid opening",
+      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
+      "published": "",
+      "deadline": "2027-01-12T19:00:00.000Z",
+      "deadlineLocal": "2027-01-12T14:00:00",
+      "method": "State bid solicitation",
+      "category": "",
+      "trades": [
+        "Other"
+      ],
+      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=27DPP01338&external=true&parentUrl=close"
     },
     {
       "region": "NYC",
@@ -2086,7 +2067,7 @@
     }
   ],
   "rows": 2284,
-  "fetchedAt": "2026-12-16T18:00:22.484Z",
+  "fetchedAt": "2026-12-17T00:13:10.681Z",
   "sourceDate": "2026-12-16",
   "stale": false
 }
