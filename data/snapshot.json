@@ -4,44 +4,6 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
-      "id": "20261207018",
-      "pin": "102202700004",
-      "title": "VARIOUS PRINTING & PRINT FINISHING EQUIPMENT AND ACCESSORIES FOR THE NYC COUNCIL",
-      "agency": "City Council",
-      "description": "The New York City Council intends to procure various printing & print finishing equipment and accessories utilizing the M/WBE Small Purchase method. This procurement opportunity is limited to businesses certified as New York City minority or women-owned business enterprises pursuant to New York City Charter § 1304. Contact Pratima Persaud at ppersaud@council.nyc.gov for a copy of the RFQ.",
-      "published": "2026-12-14",
-      "deadline": "2026-12-18T18:00:00.000Z",
-      "deadlineLocal": "2026-12-18T13:00:00",
-      "method": "M/WBE Noncompetitive Small Purchase",
-      "category": "Goods and Services",
-      "trades": [
-        "Supplies"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207018"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
-      "id": "20261124014",
-      "pin": "M-RFI1007",
-      "title": "Correction: Request for Information (RFI) for Member Experience and Journey Measurement Platform",
-      "agency": "NYC Health + Hospitals",
-      "description": "The purpose of this RFI is to identify a suitable vendor to provide a member experience and journey measurement platform. This Request for Information (RFI) is for informational purposes only, and no contract will be awarded as a result of this RFI. A vendor s response to the RFI will have no impact on the evaluation of responses to any subsequent Request for Proposals (RFP) released. Responses will be used solely for information and planning purposes.",
-      "published": "2026-12-01",
-      "deadline": "2026-12-18T20:00:00.000Z",
-      "deadlineLocal": "2026-12-18T15:00:00",
-      "method": "Request for Information",
-      "category": "Services (other than human services)",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124014"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
       "id": "20260918005",
       "pin": "CSI-CUCF-11-26",
       "title": "College of Staten Island-Campus-Wide Flood Mitigation",
@@ -863,25 +825,6 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261130017"
     },
     {
-      "id": "nj-26DPP01300",
-      "pin": "26DPP01300",
-      "title": "T0877 - Moving Services for DPMC and Cooperative Purchasing Participants",
-      "agency": "NJ Division of Purchase and Property",
-      "region": "NJ",
-      "source": "NJSTART",
-      "dateLabel": "Bid opening",
-      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
-      "published": "",
-      "deadline": "2027-01-07T19:00:00.000Z",
-      "deadlineLocal": "2027-01-07T14:00:00",
-      "method": "State bid solicitation",
-      "category": "",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=26DPP01300&external=true&parentUrl=close"
-    },
-    {
       "id": "nj-26DPP01273",
       "pin": "26DPP01273",
       "title": "T1901 - Telephonic - Tobacco Cessation Counseling (DOH) REBID",
@@ -1610,6 +1553,25 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261130021"
     },
     {
+      "id": "nj-26DPP01300",
+      "pin": "26DPP01300",
+      "title": "T0877 - Moving Services for DPMC and Cooperative Purchasing Participants",
+      "agency": "NJ Division of Purchase and Property",
+      "region": "NJ",
+      "source": "NJSTART",
+      "dateLabel": "Bid opening",
+      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
+      "published": "",
+      "deadline": "2027-01-26T19:00:00.000Z",
+      "deadlineLocal": "2027-01-26T14:00:00",
+      "method": "State bid solicitation",
+      "category": "",
+      "trades": [
+        "Other"
+      ],
+      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=26DPP01300&external=true&parentUrl=close"
+    },
+    {
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
@@ -2028,6 +1990,25 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260713031"
     },
     {
+      "id": "nj-27DPP01363",
+      "pin": "27DPP01363",
+      "title": "T2420 - Data Intermediary Services",
+      "agency": "NJ Division of Purchase and Property",
+      "region": "NJ",
+      "source": "NJSTART",
+      "dateLabel": "Bid opening",
+      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
+      "published": "",
+      "deadline": "2027-03-04T19:00:00.000Z",
+      "deadlineLocal": "2027-03-04T14:00:00",
+      "method": "State bid solicitation",
+      "category": "",
+      "trades": [
+        "Other"
+      ],
+      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=27DPP01363&external=true&parentUrl=close"
+    },
+    {
       "id": "nj-27DPP01342",
       "pin": "27DPP01342",
       "title": "T0704 - Vehicle Collision Repairs for Department of the Treasury and State Police",
@@ -2085,8 +2066,8 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260729023"
     }
   ],
-  "rows": 2312,
-  "fetchedAt": "2026-12-18T16:18:06.014Z",
+  "rows": 2313,
+  "fetchedAt": "2026-12-18T21:10:57.556Z",
   "sourceDate": "2026-12-18",
   "stale": false
 }
