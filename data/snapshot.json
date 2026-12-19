@@ -4,25 +4,6 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
-      "id": "20260918005",
-      "pin": "CSI-CUCF-11-26",
-      "title": "College of Staten Island-Campus-Wide Flood Mitigation",
-      "agency": "City University",
-      "description": "For information on this Solicitation, please visit www.cuny.edu/cunybuilds.",
-      "published": "2026-09-25",
-      "deadline": "2026-12-19T04:59:00.000Z",
-      "deadlineLocal": "2026-12-18T23:59:00",
-      "method": "Competitive Sealed Proposals",
-      "category": "Construction/Construction Services",
-      "trades": [
-        "Construction"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260918005"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
       "id": "20260706027",
       "pin": "82626B0055",
       "title": "Bid Extension: 82626B0055-BEDC-C547B: SHAFT EQUPMENT INSTALLATION & RETROFIT TUNNEL ACTIVATION",
@@ -2067,7 +2048,7 @@
     }
   ],
   "rows": 2313,
-  "fetchedAt": "2026-12-19T00:36:17.311Z",
+  "fetchedAt": "2026-12-19T06:21:01.379Z",
   "sourceDate": "2026-12-18",
   "stale": false
 }
