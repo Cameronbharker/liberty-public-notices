@@ -96,25 +96,6 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261117023"
     },
     {
-      "id": "nj-27DPP01359",
-      "pin": "27DPP01359",
-      "title": "T1954 - Professional Auctioneer Services for Vehicles and Heavy Equipment - DSS",
-      "agency": "NJ Division of Purchase and Property",
-      "region": "NJ",
-      "source": "NJSTART",
-      "dateLabel": "Bid opening",
-      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
-      "published": "",
-      "deadline": "2026-12-22T19:00:00.000Z",
-      "deadlineLocal": "2026-12-22T14:00:00",
-      "method": "State bid solicitation",
-      "category": "",
-      "trades": [
-        "Supplies"
-      ],
-      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=27DPP01359&external=true&parentUrl=close"
-    },
-    {
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
@@ -806,6 +787,25 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261130017"
     },
     {
+      "id": "nj-27DPP01359",
+      "pin": "27DPP01359",
+      "title": "T1954 - Professional Auctioneer Services for Vehicles and Heavy Equipment - DSS",
+      "agency": "NJ Division of Purchase and Property",
+      "region": "NJ",
+      "source": "NJSTART",
+      "dateLabel": "Bid opening",
+      "description": "Review the official NJSTART solicitation and attachments for scope, qualifications, submission instructions, and amendments. The date shown is the published bid opening time; confirm the response deadline in the original documents.",
+      "published": "",
+      "deadline": "2027-01-08T19:00:00.000Z",
+      "deadlineLocal": "2027-01-08T14:00:00",
+      "method": "State bid solicitation",
+      "category": "",
+      "trades": [
+        "Supplies"
+      ],
+      "url": "https://www.njstart.gov/bso/external/bidDetail.sda?docId=27DPP01359&external=true&parentUrl=close"
+    },
+    {
       "id": "nj-26DPP01273",
       "pin": "26DPP01273",
       "title": "T1901 - Telephonic - Tobacco Cessation Counseling (DOH) REBID",
@@ -1346,6 +1346,25 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
+      "id": "20261215004",
+      "pin": "1226-1",
+      "title": "Invitation for Bid for System Wide Painting Services to be Awarded to Multiple Firms",
+      "agency": "Public Library - Queens",
+      "description": "The Queens Borough Public Library (the Library ), hereby solicits proposals from experienced firms and individuals (hereinafter referred to as Bidders ) in response to this Invitation for Bid for System Wide Painting Services To be Awarded to Multiple Firms. To facilitate communication between the Library and Bidders and to ensure that all Bidders have access to the same information, all information concerning this IFB, including how to submit a bid, will be posted on the Library s website at: https://www.queenslibrary.org/about-us/procurement-opportunities. All questions regarding this IFB must be submitted as set forth in the IFB. The Library will post questions and responses on the bid website.",
+      "published": "2026-12-21",
+      "deadline": "2027-01-19T19:00:00.000Z",
+      "deadlineLocal": "2027-01-19T14:00:00",
+      "method": "Competitive Sealed Bids",
+      "category": "Construction Related Services",
+      "trades": [
+        "Construction"
+      ],
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261215004"
+    },
+    {
+      "region": "NYC",
+      "source": "NYC City Record",
+      "dateLabel": "Bid deadline",
       "id": "20261209017",
       "pin": "85727B0032",
       "title": "Correction: 85727B0032-2600094 TRUCK 6 CY REAR LOADING COMPACT COLLECTION-PARKS",
@@ -1670,6 +1689,25 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
+      "id": "20261214001",
+      "pin": "003202715",
+      "title": "TRANSPORT OF POLL-SITE VOTING SYSTEM SUPPLIES",
+      "agency": "Board of Elections",
+      "description": "The board is seeking services for transportation of poll-site voting system equipment, supplies and records for all elections from January 1st, 2027 - December 31st, 2030. Mandatory Prebid Conference on January 13th, 2027. Location: Commisioners Conference Room 6th Floor 42 Broadway New York NY 10004",
+      "published": "2026-12-21",
+      "deadline": "2027-01-28T15:30:00.000Z",
+      "deadlineLocal": "2027-01-28T10:30:00",
+      "method": "Competitive Sealed Bids",
+      "category": "Goods and Services",
+      "trades": [
+        "Supplies"
+      ],
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261214001"
+    },
+    {
+      "region": "NYC",
+      "source": "NYC City Record",
+      "dateLabel": "Bid deadline",
       "id": "20261209019",
       "pin": "82727B0001",
       "title": "82727B0001-E. 91st Street Marine Transfer Station (MTS) Under Pier Piping Repairs",
@@ -1798,6 +1836,25 @@
         "Other"
       ],
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261109021"
+    },
+    {
+      "region": "NYC",
+      "source": "NYC City Record",
+      "dateLabel": "Bid deadline",
+      "id": "20261215023",
+      "pin": "84127P0007",
+      "title": "TD/CSS for the Rehabilitations of Crooke Avenue over BMT Subway, Brighton; Caton Avenue over BMT Subway, Brighton and Church Avenue over BMT Bridges",
+      "agency": "Transportation",
+      "description": "The services to be procured is Total Design and Construction Support Services for the Rehabilitations of Crooke Avenue over BMT Subway, Brighton; Caton Avenue over BMT Subway, Brighton and Church Avenue over BMT Subway, Brighton, Borough of Brooklyn. This Procurement is subject to participation goals for Minority-Owned Business Enterprises (MBEs) as required by Section 6-129 of the New York Administrative Code. The M/WBE goal for this project is 30%. A Pre-Proposal Conference (Optional) has been scheduled for December 30, 2026, at 10:00 AM through Zoom. Proposers who wish to attend the Zoom Conference meeting can access by using the Zoom Link provided in the 'Prepare RFX' Section - SETUP Tab - Pre-Proposal/Pre-Bid Conference Section in PASSPort. This Request for Proposals (RFP) is released through PASSPort, New York City's online procurement portal. Responses to this RFP must be submitted via PASSPort. To access the RFP, vendors should visit the PASSPort public Portal at https://a0333-passportpublic.nyc.gov/rfx.html Read the DISCLAIMER and Click on the log in link provided within the DISCLAIMER instructions to respond to a Released solicitation (RFx), Log in to PASSPort, go to the RFx tab, and choose Browse My RFx Responses or Browse Public RFx to locate the RFx to which you are looking to respond. Enter the EPIN: 84127P0007 or Procurement Name in the keyword search to find the RFx. Then, click the pencil icon next to the procurement Name of the RFx you are interested in viewing. Pre-Proposal Conference Zoom Link: https://zoom.us/j/91606092258?pwd=tRaV7wUCEPq4YuguAQ9n6M6aUay5o5.1 Meeting ID: 916 0609 2258; Passcode: 245019 ; One Tap mobile: +16465189805,,91606092258#,,,,*245019# US (New York); +19292056099,,91606092258#,,,,*245019# US (New York) New York 10041. 12/30/2026 10:00:00 AM.",
+      "published": "2026-12-21",
+      "deadline": "2027-02-01T19:00:00.000Z",
+      "deadlineLocal": "2027-02-01T14:00:00",
+      "method": "Competitive Sealed Proposals",
+      "category": "Construction Related Services",
+      "trades": [
+        "Construction"
+      ],
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261215023"
     },
     {
       "region": "NYC",
@@ -2047,8 +2104,8 @@
       "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260729023"
     }
   ],
-  "rows": 2200,
-  "fetchedAt": "2026-12-21T09:05:54.422Z",
-  "sourceDate": "2026-12-18",
+  "rows": 2215,
+  "fetchedAt": "2026-12-21T19:05:30.851Z",
+  "sourceDate": "2026-12-21",
   "stale": false
 }
