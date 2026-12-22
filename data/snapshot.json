@@ -4,44 +4,6 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
-      "id": "20261119035",
-      "pin": "528551",
-      "title": "Bid Extension: SMPD_Materials_Tee (Pipes & Reducing Made In the USA)",
-      "agency": "Housing Authority",
-      "description": "The materials to be provided by the successful vendor are described in greater detail in the RFQ Number: 528551 Interested vendors are invited to obtain a copy of the opportunity at NYCHA s website, http://www.nyc.gov/nychabusiness. On the left side, click on iSupplier Vendor Registration/Login link. (1) If you have an iSupplier account, then click on the Login for registered vendors link and sign into your iSupplier account. (2) If you do not have an iSupplier account you can Request an account by clicking on New suppliers register in iSupplier to apply for log-in credentials. Once you have accessed your iSupplier account, log into your account, then choose under the Oracle Financials home page, the menu option Sourcing Supplier , then choose Sourcing , then choose Sourcing Homepage ; and conduct a search in the Search Open Negotiations box for RFQ Number 528551. For all inquiries regarding the scope of materials, please contact Jesen Quezada-De Chalus by email.",
-      "published": "2026-12-02",
-      "deadline": "2026-12-22T17:00:00.000Z",
-      "deadlineLocal": "2026-12-22T12:00:00",
-      "method": "Competitive Sealed Bids",
-      "category": "Goods",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261119035"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
-      "id": "20261117023",
-      "pin": "82627Z0004",
-      "title": "BCR Flood Forecasting",
-      "agency": "Environmental Protection",
-      "description": "This Request for Proposal ( RFx) is being released through PASSPort, New York City s online procurement portal. Responses to this RFx should be submitted via PASSPort. To access the solicitation, vendors should visit the PASSPort Public Portal at https://www.nyc.gov/site/mocs/passport/about-passport.page and click on the Search Funding Opportunities in PASSPort blue box. This will take you to the Public Portal of all procurements in the PASSPort system. To quickly locate the RFx, insert the EPIN: 82626P0026?into the Keywords search field. Anyone requiring assistance from the MOCS Service Desk should use their inquiry Submission Form: https://mocssupport.atlassian.net/servicedesk/customer/portal/8",
-      "published": "2026-11-24",
-      "deadline": "2026-12-22T19:00:00.000Z",
-      "deadlineLocal": "2026-12-22T14:00:00",
-      "method": "Competitive Sealed Proposals/Pre-Qualified List",
-      "category": "Services (other than human services)",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261117023"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
       "id": "20261016008",
       "pin": "82627B0022",
       "title": "Bid Extension: 82627B0022-BEDC-NR-107: Structural improvements to the North River WRRF",
@@ -2163,7 +2125,7 @@
     }
   ],
   "rows": 2207,
-  "fetchedAt": "2026-12-22T16:53:11.389Z",
+  "fetchedAt": "2026-12-22T22:03:13.557Z",
   "sourceDate": "2026-12-22",
   "stale": false
 }
