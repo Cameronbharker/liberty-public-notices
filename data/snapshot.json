@@ -4,63 +4,6 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
-      "id": "20261112002",
-      "pin": "2886",
-      "title": "Correction: Temporary Security Staffing",
-      "agency": "NYC Health + Hospitals",
-      "description": "NYC Health + Hospitals Hospital Police department is seeking qualified vendors to provide Temporary Security Staffing Services to support a range of needs across the enterprise. Staff will be provided upon request at all locations to include Acute Care Hospitals, Long Term Care facilities, Ambulatory Clinics, and office locations. The objective of this RFP is to identify vendors to streamline the allocation of resources pertaining to the planning, procuring, and scheduling of temporary security staff as needs are identified at the System s facilities. The awarded vendor will be expected to provide metrics in support of improved efficiencies around temporary security staff recruitment and placement.",
-      "published": "2026-11-18",
-      "deadline": "2026-12-23T22:00:00.000Z",
-      "deadlineLocal": "2026-12-23T17:00:00",
-      "method": "Request for Proposals",
-      "category": "Services (other than human services)",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261112002"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
-      "id": "20261207031",
-      "pin": "12827Y0020",
-      "title": "NYC Anti-Hate Campaign Creative",
-      "agency": "Mayor's Office of Criminal Justice",
-      "description": "The NYC Office for the Prevention of Hate Crimes seeks to procure the services of a qualified professional vendor to develop and execute a public awareness campaign. This campaign aims to bring New Yorkers together by directing them to a centralized resource hub where they can report hate crimes and bias incidents, access support, and learn how to intervene safely as bystanders. This hub would be hosted at a dedicated URL, such as nyc.gov/stophate. The campaign s intended audience includes two primary groups: (1) individuals who may be targeted by hate crimes or bias incidents based on the protected characteristics outlined above, and (2) the broader New York City community, whose collective awareness, engagement, and action are essential to preventing hate and fostering a safer, more inclusive city.",
-      "published": "2026-12-16",
-      "deadline": "2026-12-23T22:00:00.000Z",
-      "deadlineLocal": "2026-12-23T17:00:00",
-      "method": "M/WBE Noncompetitive Small Purchase",
-      "category": "Services (other than human services)",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207031"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
-      "id": "20261214027",
-      "pin": "12827Y0021",
-      "title": "NYC Anti-Hate Campaign-Media",
-      "agency": "Mayor's Office of Criminal Justice",
-      "description": "The NYC Office for the Prevention of Hate Crimes seeks to procure the services of a qualified professional vendor who will use data-informed strategies to make recommendations based on the campaign objectives and audience behavior and identity. The vendor will also establish KPI's and prepare a comprehensive media plan along with maximizing the budget to negotiate and obtain quotes and proposals from media owners and publishers both traditional and non-traditional media and social media, securing the space, coordinate and confirm placement, and manage media purchasing. This media campaign aims to bring New Yorkers together by directing them to a centralized resource hub where they can report hate crimes and bias incidents, access support, and learn how to intervene safely as bystanders. This hub would be hosted at a dedicated URL, such as nyc.gov/stophate. The media campaign s intended audience includes two primary groups: (1) individuals who may be targeted by hate crimes or bias incidents based on the protected characteristics outlined above, and (2) the broader New York City community, whose collective awareness, engagement, and action are essential to preventing hate and fostering a safer, more inclusive city.",
-      "published": "2026-12-16",
-      "deadline": "2026-12-23T22:00:00.000Z",
-      "deadlineLocal": "2026-12-23T17:00:00",
-      "method": "M/WBE Noncompetitive Small Purchase",
-      "category": "Services (other than human services)",
-      "trades": [
-        "Other"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261214027"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
       "id": "20261023014",
       "pin": "528491",
       "title": "Bid Extension: SMD Services IDIQ Contract for MAINTENANCE, SERVICE AND REPAIR OF EMERGENCY BACK-UP GENERATORS, AT VARIOUS NYCHA DEVELOPMENTS, CITYWIDE",
@@ -2164,7 +2107,7 @@
     }
   ],
   "rows": 2187,
-  "fetchedAt": "2026-12-23T17:25:57.456Z",
+  "fetchedAt": "2026-12-23T23:05:13.105Z",
   "sourceDate": "2026-12-23",
   "stale": false
 }
