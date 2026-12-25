@@ -524,6 +524,25 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
+      "id": "20261113002",
+      "pin": "",
+      "title": "Bid Extension: Bid Extension and RFQ Amendment SMD_Services_IDIQ Contract for Mold Remediation at Various NYCHA Developments, Citywide",
+      "agency": "Housing Authority",
+      "description": "Scope of Work : The Contractor shall provide all labor, materials, equipment, and qualified personnel necessary to perform mold remediation, plumbing, electrical, and general construction repairs within the apartment. Work shall include identifying and fixing all sources of leaks, and moisture issues; repairing plumbing; replacing damaged caulking, grout, surrounds, and pipe insulation, inspecting hidden wall and ceiling for hidden mold, removing mold, and restoring all affected walls, ceilings, floors, and interior finishes. Contract Term : 3 years from the award date on NYCHA s Purchase Order. NYCHA, in its sole discretion, shall have the option to extend the Term of this Contract for up to two one-year renewals . Bid Security : 100% of Contract Minimum. Payment & Performance Bonds: 100% of Minimum. Labor Law 220i Public Work Registration Certificate/Certification : Pursuant to Article 8, Section 220-i of the New York State Labor Law .The Bidder and each subcontractor must be registered with the New York State Department of Labor. See https://dol.ny.gov/contractor-and-subcontractor-landing. For additional information refer to the Important Bid Notice document attachment included in this RFQ. This Solicitation is not subject to an existing PQL This Solicitation is not subject to PLA Section 3 REO & OEO Plans. Please be advised that the Section 3 Resident Economic Opportunity (REO) and Other Economic Opportunity (OEO) Plans must be uploaded via eComply at https://nycha.ecomply.us/. Do not include Section 3 documentation via iSupplier. For assistance with eComply log-in, please contact eComply Tech support at support@ecomplysolutions.com, and eComply.support@nycha.nyc.gov . RFQ Question Submission Deadline: 12/09/2026 at 2:00PM Only questions regarding this RFQ submitted to construction.procurement@nycha.nyc.gov (include RFQ number in subject field) prior to Question Deadline will be accepted. Question & Answer Release Date: 12/16/2026 In addition to the documents attached below, bidders are directed to review the Special Notices and Conditions, Instructions to Bidders, and General Conditions prior to submitting a bid. To access these documents, click on the 'Contract Terms' tab above, and then 'Preview Contract Terms,' to download a PDF version. Prior to submitting a bid, confirm the bid response includes all required forms and documentation and that all are properly completed, signed, and notarized, where applicable. It is the bidder s sole responsibility to complete and submit its bid via iSupplier to the corresponding RFQ prior the RFQ Bid Submission Deadline. NYCHA is not responsible for delays caused by technical difficulty or caused by any other occurrence. Only electronic bids submitted online via iSupplier will be accepted. For assistance regarding iSupplier please email NYCHA Procurement at procurement@nycha.nyc.gov . Please note that if NYCHA receives no responses to this RFQ, the bid submission deadline shall be automatically extended for seven (7) days. This does not limit NYCHA's right to extend the bid deadline for any other reason. Current Prevailing Wage Links are posted on iSupplier under the Quick Links Section of Sourcing Supplier. The vendors are responsible for remaining informed of all updates to the Prevailing Wage Schedule. Interested vendors are invited to obtain a copy of the opportunity at NYCHA s website by going to http://www.nyc.gov/nychabusiness. On the left side, click on iSupplier Vendor Registration/Login link. (1) If you have an iSupplier account, then click on the Login for registered vendors link and sign into your iSupplier account. (2) If you do not have an iSupplier account you can request an account by clicking on New suppliers register in iSupplier to apply for log-in credentials. Once you have accessed your iSupplier account, log into your account, then choose under the Oracle Financials home page, the menu option Sourcing Supplier , then choose Sourcing , then choose Sourcing Homepage ; and conduct a search in the Search Open Negotiations box for RFQ Number(s) ######. Note: NYCHA only accepts electronic bids submitted online via iSupplier. Paper bids will not be accepted or considered. Please contact NYCHA Procurement at construction.procurement@nycha.nyc.gov for assistance.",
+      "published": "2026-11-24",
+      "deadline": "2027-01-07T15:00:00.000Z",
+      "deadlineLocal": "2027-01-07T10:00:00",
+      "method": "Competitive Sealed Bids",
+      "category": "Goods and Services",
+      "trades": [
+        "Other"
+      ],
+      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261113002"
+    },
+    {
+      "region": "NYC",
+      "source": "NYC City Record",
+      "dateLabel": "Bid deadline",
       "id": "20260924021",
       "pin": "25202504",
       "title": "Bid Extension: Community Pharmacy at Lincoln Hospital - GC Work (MISC) MEP Trades",
@@ -2145,7 +2164,7 @@
     }
   ],
   "rows": 2118,
-  "fetchedAt": "2026-12-25T06:14:25.235Z",
+  "fetchedAt": "2026-12-25T14:00:48.338Z",
   "sourceDate": "2026-12-24",
   "stale": false
 }
