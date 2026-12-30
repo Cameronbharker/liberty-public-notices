@@ -4,25 +4,6 @@
       "region": "NYC",
       "source": "NYC City Record",
       "dateLabel": "Bid deadline",
-      "id": "20261202002",
-      "pin": "CO-CUCF-22-26",
-      "title": "CUNY Central Office Office Renovation",
-      "agency": "City University",
-      "description": "To view and download the documents for this solicitation, please visit our website www.cuny.edu/cunybuilds . Pursuant to State Finance Law § 139-j and § 139-k, this solicitation includes and imposes certain restrictions on communications between CUCF and a Proposer during the procurement process. Further information about these requirements can be found on the New York State Office of General Services (OGS) website at: https://www.ogs.ny.gov/acpl/.",
-      "published": "2026-12-08",
-      "deadline": "2026-12-30T04:59:00.000Z",
-      "deadlineLocal": "2026-12-29T23:59:00",
-      "method": "Competitive Sealed Bids",
-      "category": "Construction/Construction Services",
-      "trades": [
-        "Construction"
-      ],
-      "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261202002"
-    },
-    {
-      "region": "NYC",
-      "source": "NYC City Record",
-      "dateLabel": "Bid deadline",
       "id": "20261201017",
       "pin": "84627B0040",
       "title": "XG-326M Bronx Street Tree Planting FY27 CBs 8, 11, 12",
@@ -2141,7 +2122,7 @@
     }
   ],
   "rows": 2002,
-  "fetchedAt": "2026-12-30T01:53:37.565Z",
+  "fetchedAt": "2026-12-30T09:25:13.518Z",
   "sourceDate": "2026-12-29",
   "stale": false
 }
